@@ -1,0 +1,14 @@
+# Environment secrets & local caches
+backend/.env
+backend/.venv/
+backend/dev_outbox/
+backend/__pycache__/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+frontend/node_modules/
+frontend/dist/
+frontend/test-results/
+frontend/playwright-report/
+.DS_Store
+Thumbs.db
