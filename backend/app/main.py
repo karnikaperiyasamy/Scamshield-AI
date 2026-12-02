@@ -13,6 +13,7 @@ from app.api.routes import (
     analyzers,
     auth,
     ecosystem,
+    extensions,
     intelligence,
     message_intelligence,
     safety,
@@ -119,6 +120,7 @@ def create_app() -> FastAPI:
     app.include_router(intelligence.intelligence_router, prefix=settings.API_V1_PREFIX)
     app.include_router(intelligence.system_router, prefix=settings.API_V1_PREFIX)
     app.include_router(intelligence.assistant_router, prefix=settings.API_V1_PREFIX)
+    app.include_router(extensions.router, prefix=settings.API_V1_PREFIX)
 
     # Serve built React SPA from ../frontend/dist when present so running the backend alone serves the full app
     frontend_dist = Path(__file__).resolve().parents[2] / "frontend" / "dist"

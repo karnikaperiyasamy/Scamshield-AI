@@ -38,7 +38,9 @@ def db_session(test_engine) -> Generator[Session, None, None]:
         # Clean all tables in dependency order before each test
         session.execute(
             text(
-                "TRUNCATE TABLE admin_audit_logs, notifications, security_health_checklist, "
+                "TRUNCATE TABLE user_privacy_preferences, detection_evaluations, "
+                "threat_indicators, scam_campaigns, guardian_confirmation_requests, "
+                "evidence_vault_items, admin_audit_logs, notifications, security_health_checklist, "
                 "education_progress, community_reports, trusted_contacts, "
                 "recovery_tasks, emergency_cases, audio_analyses, loan_analyses, "
                 "job_analyses, apk_analyses, payment_screenshot_analyses, qr_scans, "

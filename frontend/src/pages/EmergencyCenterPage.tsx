@@ -4,6 +4,7 @@ import { useAuth } from '../context/AuthContext';
 import { useLanguage } from '../context/LanguageContext';
 import { loadOfflineGuidanceCache, saveOfflineGuidanceCache } from '../utils/offlineAnalyzer';
 import { getAccessToken } from '../services/apiClient';
+import { EmergencyExtensionsPanel } from '../components/extensions/EmergencyExtensionsPanel';
 
 interface RecoveryTask {
   id: string;
@@ -289,6 +290,8 @@ export const EmergencyCenterPage: React.FC = () => {
           </div>
         </div>
       )}
+
+      <EmergencyExtensionsPanel isAuthenticated={isAuthenticated} />
     </div>
   );
 };

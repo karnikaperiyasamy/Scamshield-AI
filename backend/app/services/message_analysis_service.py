@@ -6,10 +6,12 @@ from sqlalchemy.orm import Session
 
 from app.core.config import get_settings
 from app.core.rate_limiter import rate_limiter
+from app.models.extensions import DetectionEvaluation, UserPrivacyPreference
 from app.models.user import User
 from app.repositories.message_repository import MessageRepository
 from app.schemas.message import MessageAnalysisResponse, MessageAnalyzeRequest
 from app.services.ai_service import ai_service
+from app.services.extensions.pii_redactor import redact_sensitive_pii
 from app.services.language_service import detect_message_language
 from app.services.notification_dispatcher import notify_high_risk_event
 from app.services.risk_engine import build_risk_assessment
@@ -48,7 +50,7 @@ class MessageAnalysisService:
         payload: MessageAnalyzeRequest,
         user: User,
     ) -> MessageAnalysisResponse:
-        analysis = self._run_pipeline(payload)
+        analysis = self._run_pipeline(payload, user=user)
         if payload.save_to_history and self.db is not None:
             repo = MessageRepository(self.db)
             saved = repo.save_scan(
@@ -71,7 +73,9 @@ class MessageAnalysisService:
             )
         return analysis
 
-    def _run_pipeline(self, payload: MessageAnalyzeRequest) -> MessageAnalysisResponse:
+    def _run_pipeline(
+        self, payload: MessageAnalyzeRequest, user: User | None = None
+    ) -> MessageAnalysisResponse:
         detected_language = detect_message_language(
             message=payload.message,
             requested_language=payload.language,
@@ -81,14 +85,29 @@ class MessageAnalysisService:
             category=payload.category,
             sender_information=payload.sender_information,
         )
+
+        # Respect DPDP PII redaction toggle before external AI calls
+        should_redact = self.settings.FEATURE_HYBRID_AI_PII_REDACTION
+        if should_redact and user is not None and self.db is not None:
+            pref = self.db.get(UserPrivacyPreference, user.id)
+            if pref is not None:
+                should_redact = pref.redact_pii_before_ai
+
+        ai_input_message = payload.message
+        redacted_count = 0
+        if should_redact:
+            redaction = redact_sensitive_pii(payload.message)
+            ai_input_message = redaction.redacted_text
+            redacted_count = redaction.redaction_count
+
         ai_attempt = ai_service.analyze_message(
-            message=payload.message,
+            message=ai_input_message,
             category=payload.category,
             detected_language=detected_language,
             sender_information=payload.sender_information,
             requested_language=payload.language,
         )
-        return build_risk_assessment(
+        assessment = build_risk_assessment(
             message_category=payload.category,
             requested_language=payload.language,
             detected_language=detected_language,
@@ -96,3 +115,24 @@ class MessageAnalysisService:
             rule_result=rule_result,
             ai_attempt=ai_attempt,
         )
+
+        # Record anonymized evaluation telemetry safely without blocking scan flow
+        if self.db is not None:
+            try:
+                self.db.add(
+                    DetectionEvaluation(
+                        user_id=user.id if user else None,
+                        message_category=payload.category,
+                        predicted_risk_category=assessment.risk_category,
+                        predicted_score=assessment.risk_score,
+                        confidence=assessment.confidence,
+                        analysis_method=assessment.analysis_method,
+                        ai_provider_status=assessment.ai_provider_status,
+                        pii_redacted_count=redacted_count,
+                    )
+                )
+                self.db.commit()
+            except Exception:
+                self.db.rollback()
+
+        return assessment

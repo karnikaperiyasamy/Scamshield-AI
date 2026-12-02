@@ -3,6 +3,7 @@ import { GitFork, Plus, ShieldAlert, Trash2 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { ApiError, scamJourneyApi } from '../services/apiClient';
 import type { IncidentDetailResponse, IncidentSummary } from '../types/api';
+import { CampaignAndThreatPanel } from '../components/extensions/CampaignAndThreatPanel';
 
 const INCIDENT_STATUSES = [
   'NEW',
@@ -466,6 +467,8 @@ export const ScamJourneyPage: React.FC = () => {
           )}
         </div>
       </div>
+
+      <CampaignAndThreatPanel />
     </div>
   );
 };

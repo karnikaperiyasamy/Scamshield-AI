@@ -5,6 +5,8 @@ import { useAuth } from '../context/AuthContext';
 import { useLanguage } from '../context/LanguageContext';
 import { ApiError, beforeYouActApi } from '../services/apiClient';
 import type { BeforeYouActResponse, RiskCategory } from '../types/api';
+import { VoiceAssistantBar } from '../components/extensions/VoiceAssistantBar';
+import { RealTimeSafetyFlowsPanel } from '../components/extensions/RealTimeSafetyFlowsPanel';
 
 export const BeforeYouActPage: React.FC = () => {
   const { isAuthenticated } = useAuth();
@@ -119,6 +121,11 @@ export const BeforeYouActPage: React.FC = () => {
           </div>
         </div>
 
+        <VoiceAssistantBar
+          onTranscript={(spoken) => setSituation((p) => (p ? `${p} ${spoken}` : spoken))}
+          textToRead={result?.explanation}
+        />
+
         {error && (
           <p role="alert" className="text-sm font-semibold text-red-700 bg-red-50 border border-red-200 rounded-xl p-3">
             {error}
@@ -193,6 +200,8 @@ export const BeforeYouActPage: React.FC = () => {
           </div>
         </section>
       )}
+
+      <RealTimeSafetyFlowsPanel />
     </div>
   );
 };

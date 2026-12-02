@@ -12,6 +12,7 @@ import {
 } from 'lucide-react';
 import { AnalysisReportCard } from '../components/AnalysisReportCard';
 import { CrossChannelFollowUpPanel } from '../components/CrossChannelFollowUpPanel';
+import { VoiceAssistantBar } from '../components/extensions/VoiceAssistantBar';
 import { useAuth } from '../context/AuthContext';
 import { useLanguage } from '../context/LanguageContext';
 import { ApiError, messageApi } from '../services/apiClient';
@@ -394,6 +395,12 @@ export const MessageIntelligencePage: React.FC = () => {
                 {validationError}
               </p>
             )}
+            <div className="mt-2.5">
+              <VoiceAssistantBar
+                onTranscript={(txt) => setMessage((p) => (p ? `${p} ${txt}` : txt))}
+                textToRead={currentReport?.explanation}
+              />
+            </div>
           </div>
 
           {isAuthenticated && (

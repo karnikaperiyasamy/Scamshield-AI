@@ -71,6 +71,28 @@ class Settings(BaseSettings):
     PASSWORD_RESET_EXPIRE_MINUTES: int = Field(default=30, ge=5, le=240)
     MAX_MESSAGE_LENGTH: int = Field(default=10000, ge=100, le=50000)
 
+    # Safe Feature Expansion Flags (independently toggleable)
+    FEATURE_HYBRID_AI_PII_REDACTION: bool = True
+    FEATURE_CAMPAIGN_CLUSTERING: bool = True
+    FEATURE_GOLDEN_HOUR_DRAFTS: bool = True
+    FEATURE_EVIDENCE_VAULT: bool = True
+    FEATURE_GUARDIAN_ALERTS: bool = True
+    FEATURE_THREAT_FEED: bool = True
+    FEATURE_WHATSAPP_INTEGRATION: bool = False
+    FEATURE_TELEGRAM_INTEGRATION: bool = False
+    FEATURE_ANDROID_INTEGRATION: bool = True
+    FEATURE_BROWSER_EXTENSION: bool = True
+    FEATURE_VOICE_INTERFACE: bool = True
+    FEATURE_IVR_ASSISTANCE: bool = False
+    FEATURE_EVALUATION_DASHBOARD: bool = True
+
+    # Optional External Channel Credentials
+    WHATSAPP_WEBHOOK_VERIFY_TOKEN: str = ""
+    WHATSAPP_ACCESS_TOKEN: str = ""
+    TELEGRAM_BOT_TOKEN: str = ""
+    TELEGRAM_WEBHOOK_SECRET: str = ""
+    IVR_PROVIDER_TOKEN: str = ""
+
     @field_validator("CORS_ORIGINS")
     @classmethod
     def validate_cors_origins(cls, value: str) -> str:

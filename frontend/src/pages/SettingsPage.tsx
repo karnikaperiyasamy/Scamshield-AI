@@ -4,6 +4,7 @@ import { KeyRound, Settings as SettingsIcon, Trash2 } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { useLanguage } from '../context/LanguageContext';
 import { ApiError, usersApi } from '../services/apiClient';
+import { PrivacyPreferencesPanel } from '../components/extensions/PrivacyAndEvaluationPanels';
 
 export const SettingsPage: React.FC = () => {
   const { setUser } = useAuth();
@@ -158,6 +159,8 @@ export const SettingsPage: React.FC = () => {
           </button>
         </form>
       </section>
+
+      <PrivacyPreferencesPanel />
 
       {/* Delete Account */}
       <section className="bg-red-50/70 rounded-2xl border border-red-300 p-6 space-y-4">

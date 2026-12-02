@@ -3,6 +3,10 @@ import { BookOpen, CheckCircle2, HeartHandshake, MailCheck, Shield, Trash2, User
 import { useAuth } from '../context/AuthContext';
 import { useLanguage } from '../context/LanguageContext';
 import { getAccessToken } from '../services/apiClient';
+import {
+  AdminEvaluationPanel,
+  GuardianConfirmationsPanel,
+} from '../components/extensions/PrivacyAndEvaluationPanels';
 
 interface EducationModule {
   slug: string;
@@ -468,6 +472,8 @@ export const ProtectionEcosystemPage: React.FC = () => {
               </div>
             )}
 
+            <GuardianConfirmationsPanel contacts={contacts} />
+
             {inviteError && (
               <div
                 role="alert"
@@ -630,6 +636,7 @@ export const ProtectionEcosystemPage: React.FC = () => {
               ))}
             </ul>
           )}
+          <AdminEvaluationPanel />
         </section>
       )}
     </div>

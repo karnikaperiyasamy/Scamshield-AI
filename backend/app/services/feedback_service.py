@@ -2,6 +2,7 @@
 
 from sqlalchemy.orm import Session
 
+from app.models.extensions import DetectionEvaluation
 from app.models.user import User
 from app.repositories.message_repository import MessageRepository
 from app.schemas.feedback import MessageFeedbackRequest, MessageFeedbackResponse
@@ -28,6 +29,21 @@ class FeedbackService:
             feedback_type=payload.feedback_type,
             comment=payload.comment,
         )
+        if payload.feedback_type in {"false_positive", "false_negative"}:
+            self.db.add(
+                DetectionEvaluation(
+                    user_id=user.id,
+                    message_category=scan.message_category,
+                    expected_label="legitimate" if payload.feedback_type == "false_positive" else "scam",
+                    predicted_risk_category=scan.risk_category,
+                    predicted_score=scan.risk_score,
+                    confidence=scan.confidence,
+                    analysis_method=scan.analysis_method,
+                    ai_provider_status="user_feedback",
+                    is_false_positive=payload.feedback_type == "false_positive",
+                    is_false_negative=payload.feedback_type == "false_negative",
+                )
+            )
         self.db.commit()
         self.db.refresh(entry)
         return MessageFeedbackResponse.model_validate(entry)

@@ -19,6 +19,14 @@ from app.models.ecosystem import (
     SecurityHealthChecklist,
     TrustedContact,
 )
+from app.models.extensions import (
+    DetectionEvaluation,
+    EvidenceVaultItem,
+    GuardianConfirmationRequest,
+    ScamCampaign,
+    ThreatIndicator,
+    UserPrivacyPreference,
+)
 from app.models.email_verification import EmailVerification
 from app.models.message_feedback import MessageFeedback
 from app.models.message_scan import MessageScan
@@ -61,4 +69,10 @@ __all__ = [
     "SecurityHealthChecklist",
     "Notification",
     "AdminAuditLog",
+    "EvidenceVaultItem",
+    "GuardianConfirmationRequest",
+    "ScamCampaign",
+    "ThreatIndicator",
+    "DetectionEvaluation",
+    "UserPrivacyPreference",
 ]
