@@ -18,7 +18,7 @@ from app.services.risk_engine import build_risk_assessment
 from app.services.rule_engine import analyze_with_rules
 from app.utils.exceptions import RateLimitError
 
-logger = logging.getLogger("scamshield")
+logger = logging.getLogger("safesphere")
 
 
 class MessageAnalysisService:

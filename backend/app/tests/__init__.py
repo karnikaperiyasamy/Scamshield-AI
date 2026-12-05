@@ -1,1 +1,1 @@
-"""Backend test suite for ScamShield AI Module 01."""
+"""Backend test suite for SafeSphere AI."""

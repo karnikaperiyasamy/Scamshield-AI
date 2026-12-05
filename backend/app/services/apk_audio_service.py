@@ -241,7 +241,7 @@ class APKAudioService:
             "Report digital arrest or scam calls at 1930 / cybercrime.gov.in / sancharsaathi.gov.in.",
         ]
         limitations = [
-            "ScamShield AI analyzes only user-submitted transcripts/recordings—it does not monitor live phone or WhatsApp calls.",
+            "SafeSphere AI analyzes only user-submitted transcripts/recordings—it does not monitor live phone or WhatsApp calls.",
             "No automated audio check can conclusively prove whether a voice is human or AI-synthesized.",
         ]
 

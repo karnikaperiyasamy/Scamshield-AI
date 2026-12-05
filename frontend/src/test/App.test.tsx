@@ -83,14 +83,14 @@ function mockBaseFetch(customHandler?: (url: string, init?: RequestInit) => Prom
   });
 }
 
-describe('ScamShield AI Module 01 Frontend', () => {
+describe('SafeSphere AI Frontend', () => {
   it('renders landing page and allows navigating to Message Safety as a guest', async () => {
     mockBaseFetch();
     window.history.pushState({}, '', '/');
     render(<App />);
 
     expect(
-      screen.getByRole('heading', { name: /Think Before You Trust\. Stay Ahead of Scams\./i })
+      screen.getByRole('heading', { name: /Think Smart\. Stay Safe\./i })
     ).toBeInTheDocument();
 
     const user = userEvent.setup();
@@ -172,7 +172,7 @@ describe('ScamShield AI Module 01 Frontend', () => {
     // Navigate to protected /history while unauthenticated -> redirected to /login
     await user.click(screen.getByRole('link', { name: /^Login$/i }));
     expect(
-      await screen.findByRole('heading', { name: /Sign in to ScamShield AI/i })
+      await screen.findByRole('heading', { name: /Sign in to SafeSphere AI/i })
     ).toBeInTheDocument();
   });
 

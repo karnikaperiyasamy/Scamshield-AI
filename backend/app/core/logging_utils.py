@@ -46,7 +46,7 @@ class SensitiveDataFilter(logging.Filter):
 
 def configure_logging(level: int = logging.INFO) -> logging.Logger:
     """Configure application logger with sensitive-data redaction."""
-    logger = logging.getLogger("scamshield")
+    logger = logging.getLogger("safesphere")
     if not logger.handlers:
         handler = logging.StreamHandler()
         formatter = logging.Formatter(

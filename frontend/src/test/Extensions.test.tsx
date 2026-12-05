@@ -11,7 +11,7 @@ afterEach(() => {
   vi.restoreAllMocks();
 });
 
-describe('ScamShield AI Extension Components', () => {
+describe('SafeSphere AI Extension Components', () => {
   it('renders VoiceAssistantBar, handles unavailable mic gracefully, and transcribes uploaded clip', async () => {
     const user = userEvent.setup();
     const onTranscript = vi.fn();
@@ -122,7 +122,7 @@ describe('ScamShield AI Extension Components', () => {
               action: 'Block UPI and cards immediately.',
             },
             complaint_draft: 'To The Cyber Crime Cell (cybercrime.gov.in): UTR 123456789012',
-            disclaimer: 'User-reviewed draft only; ScamShield does not auto-file.',
+            disclaimer: 'User-reviewed draft only; SafeSphere AI does not auto-file.',
           }),
           { status: 200 }
         );

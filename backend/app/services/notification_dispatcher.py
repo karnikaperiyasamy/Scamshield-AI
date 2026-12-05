@@ -9,7 +9,7 @@ from app.models.ecosystem import Notification, TrustedContact
 from app.models.user import User
 from app.services.email_service import email_service
 
-logger = logging.getLogger("scamshield")
+logger = logging.getLogger("safesphere")
 
 
 def create_notification_and_email(

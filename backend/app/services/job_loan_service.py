@@ -74,7 +74,7 @@ class JobLoanService:
             "Never pay registration, interview, training, or laptop deposit fees to secure employment.",
         ]
         limitations = [
-            "ScamShield AI cannot conclusively declare a company fraudulent from weak signals alone; verify via official corporate channels and MCA/CIN records.",
+            "SafeSphere AI cannot conclusively declare a company fraudulent from weak signals alone; verify via official corporate channels and MCA/CIN records.",
         ]
 
         analysis_id = None
@@ -161,7 +161,7 @@ class JobLoanService:
             "Only install financial apps from official app stores and review requested permissions.",
         ]
         limitations = [
-            "ScamShield AI does not perform live credit-bureau checks or verify RBI regulatory status automatically.",
+            "SafeSphere AI does not perform live credit-bureau checks or verify RBI regulatory status automatically.",
         ]
 
         analysis_id = None

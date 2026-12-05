@@ -225,8 +225,8 @@ export interface TranslationBundle {
 
 export const TRANSLATIONS: Record<UiLanguage, TranslationBundle> = {
   en: {
-    brandName: 'ScamShield AI',
-    tagline: 'Think Before You Trust. Stay Ahead of Scams.',
+    brandName: 'SafeSphere AI',
+    tagline: 'Think Smart. Stay Safe.',
     nav: {
       home: 'Home',
       messageSafety: 'Message Safety',
@@ -248,10 +248,10 @@ export const TRANSLATIONS: Record<UiLanguage, TranslationBundle> = {
     offlineBanner:
       'You are currently offline. Online AI analysis is unavailable—Message Safety uses local pattern checks only and displays cached emergency guidance.',
     hero: {
-      badge: 'Digital Fraud Intelligence & Safety Platform for India',
-      headline: 'Think Before You Trust. Stay Ahead of Scams.',
+      badge: 'Digital Protection & Fraud-Prevention Ecosystem',
+      headline: 'Think Smart. Stay Safe.',
       description:
-        'An intelligent digital safety companion that helps you identify suspicious messages, links, payments, QR codes and digital threats before they put you at risk.',
+        'SafeSphere AI is an intelligent digital safety and fraud-prevention platform that helps individuals, families, students, senior citizens and businesses identify digital threats, prevent scams, protect sensitive information and respond to cyber fraud.',
       primaryCta: 'Start Protecting Yourself',
       secondaryCta: 'Explore Protection',
       tertiaryCta: 'Before-You-Act Check',
@@ -279,7 +279,7 @@ export const TRANSLATIONS: Record<UiLanguage, TranslationBundle> = {
         { title: 'Family Protection', desc: 'Consent-based trusted contacts receive high-risk warnings without reading private chats.' },
         { title: 'Emergency Cyber Help', desc: 'Immediate recovery checklists, evidence PDF reports, and India 1930 reporting links.' },
       ],
-      howTitle: 'How ScamShield AI Helps You',
+      howTitle: 'How SafeSphere AI Protects You',
       howSteps: [
         { title: '1. Identify Signals', desc: 'Spot suspicious urgency, impersonation, hidden fees, and unsafe links early.' },
         { title: '2. Understand Why', desc: 'Read plain-language explanations highlighting exact risky phrases and tactics.' },
@@ -439,7 +439,7 @@ export const TRANSLATIONS: Record<UiLanguage, TranslationBundle> = {
       bestScore: 'Best Quiz Score',
       healthTitle: 'Personal Cybersecurity Health',
       familyTitle: 'Family Guardian & Trusted Contacts',
-      familySubtitle: 'Consent-based alerts only. ScamShield never exposes raw private messages.',
+      familySubtitle: 'Consent-based alerts only. SafeSphere AI never exposes raw private messages.',
       namePlaceholder: 'Trusted person name',
       emailPlaceholder: 'Trusted person email',
       relPlaceholder: 'Relationship (e.g. Parent)',
@@ -477,8 +477,8 @@ export const TRANSLATIONS: Record<UiLanguage, TranslationBundle> = {
       personalGuidanceTitle: 'Personal Safety Guidance',
     },
     auth: {
-      loginTitle: 'Sign in to ScamShield AI',
-      registerTitle: 'Create Your ScamShield AI Account',
+      loginTitle: 'Sign in to SafeSphere AI',
+      registerTitle: 'Create Your SafeSphere AI Account',
       signInBtn: 'Sign In',
       createAccBtn: 'Create Account',
       historyTitle: 'Saved Scan History',
@@ -492,16 +492,16 @@ export const TRANSLATIONS: Record<UiLanguage, TranslationBundle> = {
       cautious: 'NO KNOWN RED FLAGS YET — STAY CAUTIOUS',
     },
     footer: {
-      aboutTitle: 'About ScamShield AI',
-      aboutDesc: 'Contextual scam prevention, link/QR inspection, family alerts, and cyber-fraud response guidance across India. Never claims 100% safety guarantees.',
+      aboutTitle: 'About SafeSphere AI',
+      aboutDesc: 'SafeSphere AI is an intelligent digital safety and fraud-prevention platform that helps individuals, families, students, senior citizens and businesses identify digital threats, prevent scams, protect sensitive information and respond to cyber fraud.',
       toolsTitle: 'Protection Tools',
       resourcesTitle: 'Resources & Legal',
       disclaimer: 'Disclaimer: Automated checks identify known scam signals and contextual risks, never 100% safety. Report active financial fraud via 1930 or cybercrime.gov.in.',
     },
   },
   ta: {
-    brandName: 'ScamShield AI',
-    tagline: 'நம்பும் முன் சிந்தியுங்கள். மோசடிகளில் இருந்து பாதுகாப்பாக இருங்கள்.',
+    brandName: 'SafeSphere AI',
+    tagline: 'புத்திசாலித்தனமாக சிந்தியுங்கள். பாதுகாப்பாக இருங்கள்.',
     nav: {
       home: 'முகப்பு',
       messageSafety: 'செய்தி பாதுகாப்பு',
@@ -554,7 +554,7 @@ export const TRANSLATIONS: Record<UiLanguage, TranslationBundle> = {
         { title: 'குடும்ப பாதுகாப்பு', desc: 'அனுமதியுடன் நம்பகமான குடும்பத்தினருக்கு அதிக ஆபத்து எச்சரிக்கை அனுப்பும்.' },
         { title: 'அவசர சைபர் உதவி', desc: '1930 புகார் வழிகாட்டுதல் மற்றும் ஆதார PDF அறிக்கை தயாரிக்கும்.' },
       ],
-      howTitle: 'ScamShield AI உங்களுக்கு உதவும் விதம்',
+      howTitle: 'SafeSphere AI உங்களுக்கு உதவும் விதம்',
       howSteps: [
         { title: '1. அறிகுறிகளை அடையாளம் காணுங்கள்', desc: 'அவசரம், மிரட்டல், மறைமுக கட்டணம் மற்றும் போலி இணைப்புகளை அறியுங்கள்.' },
         { title: '2. காரணத்தைப் புரிந்து கொள்ளுங்கள்', desc: 'எளிய மொழியில் அபாய வரிகளைத் தனித்துப் பாருங்கள்.' },
@@ -752,8 +752,8 @@ export const TRANSLATIONS: Record<UiLanguage, TranslationBundle> = {
       personalGuidanceTitle: 'தனிப்பட்ட பாதுகாப்பு ஆலோசனை',
     },
     auth: {
-      loginTitle: 'ScamShield AI-ல் உள்நுழைக',
-      registerTitle: 'புதிய ScamShield AI கணக்கு தொடங்குக',
+      loginTitle: 'SafeSphere AI-ல் உள்நுழைக',
+      registerTitle: 'புதிய SafeSphere AI கணக்கு தொடங்குக',
       signInBtn: 'உள்நுழைக',
       createAccBtn: 'கணக்கு உருவாக்கு',
       historyTitle: 'சேமித்த சோதனை வரலாறு',
@@ -767,7 +767,7 @@ export const TRANSLATIONS: Record<UiLanguage, TranslationBundle> = {
       cautious: 'தெரிந்த அபாயங்கள் இல்லை — உண்மையானதாக இருக்கலாம்',
     },
     footer: {
-      aboutTitle: 'ScamShield AI பற்றி',
+      aboutTitle: 'SafeSphere AI பற்றி',
       aboutDesc: 'செய்திகள், இணைப்புகள், QR குறியீடுகள், குடும்ப பாதுகாப்பு மற்றும் சைபர் மோசடி அவசர வழிகாட்டுதல். 100% பாதுகாப்பு உத்தரவாதம் இல்லை.',
       toolsTitle: 'பாதுகாப்பு கருவிகள்',
       resourcesTitle: 'அவசர உதவிகள் & விதிமுறைகள்',
@@ -775,8 +775,8 @@ export const TRANSLATIONS: Record<UiLanguage, TranslationBundle> = {
     },
   },
   hi: {
-    brandName: 'ScamShield AI',
-    tagline: 'भरोसा करने से पहले सोचें। ऑनलाइन धोखाधड़ी से आगे रहें।',
+    brandName: 'SafeSphere AI',
+    tagline: 'समझदारी से सोचें। सुरक्षित रहें।',
     nav: {
       home: 'होम',
       messageSafety: 'संदेश जांच',
@@ -829,7 +829,7 @@ export const TRANSLATIONS: Record<UiLanguage, TranslationBundle> = {
         { title: 'पारिवारिक सुरक्षा', desc: 'परिवार के विश्वसनीय संपर्कों को निजी चैट दिखाए बिना खतरा अलर्ट भेजें।' },
         { title: 'आपातकालीन साइबर सहायता', desc: '1930 रिपोर्टिंग गाइड, चेकलिस्ट और PDF रिपोर्ट डाउनलोड सुविधा।' },
       ],
-      howTitle: 'ScamShield AI आपकी मदद कैसे करता है',
+      howTitle: 'SafeSphere AI आपकी मदद कैसे करता है',
       howSteps: [
         { title: '1. संकेत पहचानें', desc: 'नकली जल्दबाज़ी, धमकी, छिपी फीस और संदिग्ध लिंक को तुरंत पकड़ें।' },
         { title: '2. कारण समझें', desc: 'सरल शब्दों में समझें कि संदेश क्यों संदिग्ध है या वास्तविक लगता है।' },
@@ -1027,8 +1027,8 @@ export const TRANSLATIONS: Record<UiLanguage, TranslationBundle> = {
       personalGuidanceTitle: 'व्यक्तिगत सुरक्षा मार्गदर्शन',
     },
     auth: {
-      loginTitle: 'ScamShield AI में साइन इन करें',
-      registerTitle: 'अपना ScamShield AI खाता बनाएं',
+      loginTitle: 'SafeSphere AI में साइन इन करें',
+      registerTitle: 'अपना SafeSphere AI खाता बनाएं',
       signInBtn: 'साइन इन करें',
       createAccBtn: 'खाता बनाएं',
       historyTitle: 'सहेजा गया जांच इतिहास',
@@ -1042,7 +1042,7 @@ export const TRANSLATIONS: Record<UiLanguage, TranslationBundle> = {
       cautious: 'कोई ज्ञात खतरा नहीं — वास्तविक हो सकता है',
     },
     footer: {
-      aboutTitle: 'ScamShield AI के बारे में',
+      aboutTitle: 'SafeSphere AI के बारे में',
       aboutDesc: 'संदेश, लिंक, QR जांच, पारिवारिक सुरक्षा और भारत में साइबर धोखाधड़ी सहायता। 100% सुरक्षा की गारंटी नहीं देता।',
       toolsTitle: 'सुरक्षा टूल्स',
       resourcesTitle: 'आपातकालीन संसाधन व नीतियां',

@@ -122,7 +122,7 @@ export const EmergencyCenterPage: React.FC = () => {
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `scamshield-case-${caseId}.pdf`;
+    a.download = `safesphere-case-${caseId}.pdf`;
     a.click();
     URL.revokeObjectURL(url);
   };

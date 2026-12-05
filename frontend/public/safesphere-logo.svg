@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="SafeSphere AI Logo">
+  <defs>
+    <linearGradient id="ss-shield-bg" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1D4ED8" />
+      <stop offset="100%" stop-color="#0B1220" />
+    </linearGradient>
+    <linearGradient id="ss-orbit" x1="16" y1="18" x2="48" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14B8A6" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+  </defs>
+  <!-- Outer Protective Shield -->
+  <path
+    d="M32 4L10 13.5V30.5C10 44.2 19.4 55.9 32 60C44.6 55.9 54 44.2 54 30.5V13.5L32 4Z"
+    fill="url(#ss-shield-bg)"
+    stroke="#60A5FA"
+    stroke-opacity="0.45"
+    stroke-width="2"
+  />
+  <!-- Subtle Spherical Sphere Core -->
+  <circle cx="32" cy="31" r="13.5" stroke="url(#ss-orbit)" stroke-width="2.4" fill="#0F172A" fill-opacity="0.35" />
+  <ellipse cx="32" cy="31" rx="13.5" ry="5.5" transform="rotate(-24 32 31)" stroke="#93C5FD" stroke-opacity="0.7" stroke-width="1.5" />
+  <!-- AI Spark / Core Node -->
+  <path
+    d="M32 23.5L33.9 29.1L39.5 31L33.9 32.9L32 38.5L30.1 32.9L24.5 31L30.1 29.1L32 23.5Z"
+    fill="#2DD4BF"
+  />
+  <circle cx="43.5" cy="21" r="2.2" fill="#38BDF8" />
+</svg>

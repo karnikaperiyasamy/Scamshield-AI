@@ -215,7 +215,7 @@ def download_case_pdf(
     return Response(
         content=pdf_bytes,
         media_type="application/pdf",
-        headers={"Content-Disposition": f'attachment; filename="scamshield-case-{case_id}.pdf"'},
+        headers={"Content-Disposition": f'attachment; filename="safesphere-case-{case_id}.pdf"'},
     )
 
 

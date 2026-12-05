@@ -70,7 +70,7 @@ class EmergencyService:
                 {"name": "Cyber Financial Fraud Helpline", "contact": "1930", "url": "https://cybercrime.gov.in/"},
                 {"name": "Sanchar Saathi (Chakshu / CEIR)", "contact": "Portal", "url": "https://sancharsaathi.gov.in/"},
             ],
-            "disclaimer": "ScamShield AI provides structured guidance only. It cannot automatically freeze bank accounts, recover money, or file official police FIRs on your behalf.",
+            "disclaimer": "SafeSphere AI provides structured guidance only. It cannot automatically freeze bank accounts, recover money, or file official police FIRs on your behalf.",
         }
 
     def create_case(self, payload: EmergencyCaseCreateRequest, user: User) -> EmergencyCaseResponse:
@@ -122,7 +122,7 @@ class EmergencyService:
                     full_name=contact.contact_name,
                     title=f"Emergency Support Alert from {user.full_name}",
                     message=(
-                        f"{user.full_name} opened an emergency response case ('{case.title}') on ScamShield AI. "
+                        f"{user.full_name} opened an emergency response case ('{case.title}') on SafeSphere AI. "
                         "Please reach out to support them safely. Private message/file evidence is never automatically shared."
                     ),
                 )
@@ -209,7 +209,7 @@ class EmergencyService:
         y = height - 50
 
         pdf.setFont("Helvetica-Bold", 15)
-        pdf.drawString(40, y, "ScamShield AI — User Incident & Evidence Summary Report")
+        pdf.drawString(40, y, "SafeSphere AI — User Incident & Evidence Summary Report")
         y -= 22
 
         pdf.setFont("Helvetica", 10)

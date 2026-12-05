@@ -79,7 +79,7 @@ export async function tryRefreshSession(): Promise<AuthResponse | null> {
   }
 
   refreshPromise = (async () => {
-    const csrf = inMemoryCsrfToken || readCookie('scamshield_csrf_token');
+    const csrf = inMemoryCsrfToken || readCookie('safesphere_csrf_token');
     if (!csrf) {
       return null;
     }
@@ -181,7 +181,7 @@ export const authApi = {
   },
 
   async logout(): Promise<MessageResponse> {
-    const csrf = inMemoryCsrfToken || readCookie('scamshield_csrf_token') || '';
+    const csrf = inMemoryCsrfToken || readCookie('safesphere_csrf_token') || '';
     try {
       return await request<MessageResponse>('/auth/logout', {
         method: 'POST',

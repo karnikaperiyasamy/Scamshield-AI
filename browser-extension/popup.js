@@ -52,7 +52,7 @@ document.addEventListener('DOMContentLoaded', () => {
       resultBox.appendChild(p);
       resultBox.style.display = 'block';
     } catch {
-      resultBox.textContent = 'Unable to connect to local ScamShield AI server (127.0.0.1:8010).';
+      resultBox.textContent = 'Unable to connect to local SafeSphere AI server (127.0.0.1:8010).';
       resultBox.style.display = 'block';
     } finally {
       checkBtn.disabled = false;

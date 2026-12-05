@@ -12,8 +12,8 @@ import type {
   UserProfile,
 } from '../types/api';
 
-const PENDING_SAVE_STORAGE_KEY = 'scamshield_pending_guest_save';
-const GUEST_HISTORY_STORAGE_KEY = 'scamshield_guest_local_scans';
+const PENDING_SAVE_STORAGE_KEY = 'safesphere_pending_guest_save';
+const GUEST_HISTORY_STORAGE_KEY = 'safesphere_guest_local_scans';
 
 export interface PendingGuestAnalysis {
   input: MessageInputPayload;

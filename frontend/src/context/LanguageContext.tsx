@@ -8,7 +8,7 @@ interface LanguageContextValue {
   t: TranslationBundle;
 }
 
-const STORAGE_KEY = 'scamshield_ui_lang';
+const STORAGE_KEY = 'safesphere_ui_lang';
 
 const LanguageContext = createContext<LanguageContextValue | undefined>(undefined);
 

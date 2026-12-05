@@ -157,7 +157,7 @@ SCENARIO_KNOWLEDGE = {
             "Urgent KYC/PAN/SIM suspension links frequently lead to phishing pages designed to capture login credentials, card details, or OTPs.",
         ],
         "advice": [
-            "Check the link carefully or scan it with ScamShield's URL Checker before opening.",
+            "Check the link carefully or scan it with SafeSphere AI's URL Checker before opening.",
         ],
         "avoid": [
             "Do not log into banking or government portals from SMS/WhatsApp shortened links.",
@@ -380,7 +380,7 @@ class BeforeYouActService:
 
         limitations = [
             "Before-You-Act guidance evaluates only the scenario description you provided and cannot verify real-world identity or guarantee safety.",
-            "ScamShield AI never asks for your OTP, UPI PIN, passwords, or bank account credentials.",
+            "SafeSphere AI never asks for your OTP, UPI PIN, passwords, or bank account credentials.",
         ]
 
         return BeforeYouActResponse(

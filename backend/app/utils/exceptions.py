@@ -1,4 +1,4 @@
-"""Domain and HTTP-safe exceptions for ScamShield AI Module 01."""
+"""Domain and HTTP-safe exceptions for SafeSphere AI."""
 
 
 class AppError(Exception):

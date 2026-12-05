@@ -191,7 +191,7 @@ export const LoginPage: React.FC = () => {
 
         <div className="mt-6 pt-5 border-t border-slate-200 space-y-3 text-sm">
           <div className="flex items-center justify-between">
-            <span className="text-slate-600">New to ScamShield AI?</span>
+            <span className="text-slate-600">New to SafeSphere AI?</span>
             <Link to="/register" className="text-blue-700 font-semibold hover:underline">
               Create an account
             </Link>

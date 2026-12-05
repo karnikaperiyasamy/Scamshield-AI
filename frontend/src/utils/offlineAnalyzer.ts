@@ -1,6 +1,6 @@
 import type { DetectedIndicator, MessageAnalysisResponse } from '../types/api';
 
-const OFFLINE_CACHE_KEY = 'scamshield_offline_guidance_cache_v1';
+const OFFLINE_CACHE_KEY = 'safesphere_offline_guidance_cache_v1';
 
 export function saveOfflineGuidanceCache(data: unknown): void {
   try {

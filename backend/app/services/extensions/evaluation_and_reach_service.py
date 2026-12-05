@@ -169,7 +169,7 @@ class ReachChannelService:
             "channel": "whatsapp",
             "outbound_reply_ready": has_token,
             "delivery_note": (
-                "Processed via ScamShield analyzer. Outbound Meta Cloud API reply requires WHATSAPP_ACCESS_TOKEN."
+                "Processed via SafeSphere AI analyzer. Outbound Meta Cloud API reply requires WHATSAPP_ACCESS_TOKEN."
                 if not has_token
                 else "Processed and ready for outbound Meta Cloud API dispatch."
             ),
@@ -193,7 +193,7 @@ class ReachChannelService:
             "chat_id": chat_id,
             "outbound_reply_ready": has_token,
             "delivery_note": (
-                "Processed via ScamShield analyzer. Outbound Telegram Bot API dispatch requires TELEGRAM_BOT_TOKEN."
+                "Processed via SafeSphere AI analyzer. Outbound Telegram Bot API dispatch requires TELEGRAM_BOT_TOKEN."
                 if not has_token
                 else "Processed and ready for outbound Telegram Bot API reply."
             ),
@@ -235,7 +235,7 @@ class ReachChannelService:
             "channel": "android_share_intent",
             "source_app": source_app,
             "assessment": analysis,
-            "policy_notice": "ScamShield inspects only text/links explicitly shared by the user via Android Share.",
+            "policy_notice": "SafeSphere AI inspects only text/links explicitly shared by the user via Android Share.",
         }
 
     def handle_ivr_assist(self, language: str, caller_topic: str) -> dict:

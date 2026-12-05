@@ -128,7 +128,7 @@ export const AppRoutes: React.FC = () => {
             <div className="text-sm font-extrabold text-white">{t.footer.aboutTitle}</div>
             <p className="text-slate-400 leading-relaxed">{t.footer.aboutDesc}</p>
             <p className="text-slate-400">
-              Support Contact: <span className="text-slate-200">support@scamshield.in</span>
+              Support Contact: <span className="text-slate-200">support@safesphere.ai</span>
             </p>
           </div>
           <div className="space-y-2">

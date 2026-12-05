@@ -1,1 +1,1 @@
-"""ScamShield AI Backend Application Package."""
+"""SafeSphere AI Backend Application Package."""

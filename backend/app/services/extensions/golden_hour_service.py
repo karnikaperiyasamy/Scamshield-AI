@@ -108,7 +108,7 @@ class GoldenHourService:
             "Action Requested:\n"
             "Requesting urgent transaction lien/hold inquiry as per RBI/cybercrime reporting protocols and "
             "acknowledgment reference number.\n"
-            "=== IMPORTANT NOTICE: User-prepared draft only. ScamShield AI does NOT submit FIRs/complaints or freeze accounts automatically. ==="
+            "=== IMPORTANT NOTICE: User-prepared draft only. SafeSphere AI does NOT submit FIRs/complaints or freeze accounts automatically. ==="
         )
 
         return {
@@ -124,6 +124,6 @@ class GoldenHourService:
             "complaint_draft": draft_text,
             "disclaimer": (
                 "This auto-filled draft helps you report faster via 1930 or cybercrime.gov.in. "
-                "ScamShield AI cannot automatically freeze accounts, file official police FIRs, or guarantee recovery."
+                "SafeSphere AI cannot automatically freeze accounts, file official police FIRs, or guarantee recovery."
             ),
         }

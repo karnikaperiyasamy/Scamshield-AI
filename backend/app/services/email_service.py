@@ -10,7 +10,7 @@ import smtplib
 
 from app.core.config import get_settings
 
-logger = logging.getLogger("scamshield")
+logger = logging.getLogger("safesphere")
 
 SYNTHETIC_TEST_DOMAINS = (
     ".example",
@@ -62,10 +62,10 @@ class EmailService:
             if otp_code
             else "\n"
         )
-        subject = "Verify your ScamShield AI email address"
+        subject = "Verify your SafeSphere AI email address"
         body = (
             f"Hello {full_name},\n\n"
-            "Welcome to ScamShield AI — Think Before You Trust.\n"
+            "Welcome to SafeSphere AI — Think Smart. Stay Safe.\n"
             f"{otp_block}"
             "Or verify with one click by opening the link below:\n"
             f"{verify_url}\n\n"
@@ -77,10 +77,10 @@ class EmailService:
     def send_password_reset_email(self, recipient: str, full_name: str, raw_token: str) -> EmailDeliveryResult:
         settings = get_settings()
         reset_url = f"{settings.FRONTEND_ORIGIN}/reset-password?token={raw_token}"
-        subject = "Reset your ScamShield AI password"
+        subject = "Reset your SafeSphere AI password"
         body = (
             f"Hello {full_name},\n\n"
-            "A password reset was requested for your ScamShield AI account.\n"
+            "A password reset was requested for your SafeSphere AI account.\n"
             f"Open this link to choose a new password:\n{reset_url}\n\n"
             f"This link expires in {settings.PASSWORD_RESET_EXPIRE_MINUTES} minutes and can only be used once.\n"
             "If you did not request a password reset, please secure your account or ignore this message.\n"
@@ -88,10 +88,10 @@ class EmailService:
         return self._dispatch(recipient=recipient, subject=subject, body=body, kind="password_reset")
 
     def send_security_alert_email(self, recipient: str, full_name: str, event_title: str, detail: str) -> EmailDeliveryResult:
-        subject = f"ScamShield AI Security Alert: {event_title}"
+        subject = f"SafeSphere AI Security Alert: {event_title}"
         body = (
             f"Hello {full_name},\n\n"
-            f"A security event occurred on your ScamShield AI account:\n"
+            f"A security event occurred on your SafeSphere AI account:\n"
             f"- Event: {event_title}\n"
             f"- Details: {detail}\n"
             f"- Time (UTC): {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')}\n\n"
@@ -109,10 +109,10 @@ class EmailService:
         recommended_actions: list[str] | None = None,
     ) -> EmailDeliveryResult:
         actions_text = "\n".join(f"- {a}" for a in (recommended_actions or [])[:4]) or "- Verify directly through official bank or government channels."
-        subject = f"ScamShield AI Threat Alert ({risk_category}) — {tool_name}"
+        subject = f"SafeSphere AI Threat Alert ({risk_category}) — {tool_name}"
         body = (
             f"Hello {full_name},\n\n"
-            f"ScamShield AI detected elevated risk indicators in your recent {tool_name} check:\n"
+            f"SafeSphere AI detected elevated risk indicators in your recent {tool_name} check:\n"
             f"- Assessment: {risk_category}\n"
             f"- Summary: {summary}\n\n"
             f"Recommended Next Steps:\n{actions_text}\n\n"
@@ -129,12 +129,12 @@ class EmailService:
         relationship_label: str,
     ) -> EmailDeliveryResult:
         settings = get_settings()
-        subject = f"{inviter_name} invited you as a ScamShield AI Trusted Contact"
+        subject = f"{inviter_name} invited you as a SafeSphere AI Trusted Contact"
         body = (
             f"Hello {contact_name},\n\n"
-            f"{inviter_name} added you as a trusted contact ({relationship_label}) on ScamShield AI.\n"
+            f"{inviter_name} added you as a trusted contact ({relationship_label}) on SafeSphere AI.\n"
             "When consented, trusted contacts can receive important high-risk scam warnings or emergency support alerts—without sharing private messages or scans.\n\n"
-            f"Visit ScamShield AI Safety Center: {settings.FRONTEND_ORIGIN}/protection\n"
+            f"Visit SafeSphere AI Safety Center: {settings.FRONTEND_ORIGIN}/protection\n"
         )
         return self._dispatch(recipient=recipient, subject=subject, body=body, kind="family_invitation")
 
@@ -148,10 +148,10 @@ class EmailService:
     ) -> EmailDeliveryResult:
         settings = get_settings()
         steps_text = "\n".join(f"- {item}" for item in checklist_items[:6])
-        subject = f"ScamShield AI Emergency Action Plan: {case_title}"
+        subject = f"SafeSphere AI Emergency Action Plan: {case_title}"
         body = (
             f"Hello {full_name},\n\n"
-            f"Your ScamShield AI emergency response checklist for '{case_title}' ({scenario}) is active:\n\n"
+            f"Your SafeSphere AI emergency response checklist for '{case_title}' ({scenario}) is active:\n\n"
             f"{steps_text}\n\n"
             "Official India Reporting Channels:\n"
             "- Financial Cyber Fraud Helpline: 1930\n"
@@ -168,8 +168,8 @@ class EmailService:
         title: str,
         message: str,
     ) -> EmailDeliveryResult:
-        subject = f"ScamShield AI Notification: {title}"
-        body = f"Hello {full_name},\n\n{message}\n\n— ScamShield AI Security Notifications\n"
+        subject = f"SafeSphere AI Notification: {title}"
+        body = f"Hello {full_name},\n\n{message}\n\n— SafeSphere AI Security Notifications\n"
         return self._dispatch(recipient=recipient, subject=subject, body=body, kind="notification")
 
     def _dispatch(self, recipient: str, subject: str, body: str, kind: str) -> EmailDeliveryResult:
@@ -186,7 +186,7 @@ class EmailService:
             try:
                 msg = EmailMessage()
                 msg["Subject"] = subject
-                msg["From"] = f"ScamShield AI <{settings.SMTP_FROM_EMAIL}>"
+                msg["From"] = f"SafeSphere AI <{settings.SMTP_FROM_EMAIL}>"
                 msg["To"] = recipient
                 msg.set_content(body)
 

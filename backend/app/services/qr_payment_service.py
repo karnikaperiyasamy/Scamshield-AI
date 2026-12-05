@@ -173,7 +173,7 @@ class QRPaymentService:
             "Do not open shortened or unfamiliar URLs decoded from unsolicited QR codes.",
         ]
         limitations = [
-            "ScamShield AI never initiates payments, cannot block third-party payment apps, and cannot verify real-world merchant ownership without authorized bank APIs.",
+            "SafeSphere AI never initiates payments, cannot block third-party payment apps, and cannot verify real-world merchant ownership without authorized bank APIs.",
         ]
 
         scan_id = None
@@ -334,7 +334,7 @@ class QRPaymentService:
         ]
         limitations = [
             "A screenshot NEVER proves money was transferred. Fraudsters routinely edit receipts or strip metadata.",
-            "ScamShield AI cannot query your bank or NPCI/UPI ledger to verify transaction settlement.",
+            "SafeSphere AI cannot query your bank or NPCI/UPI ledger to verify transaction settlement.",
         ]
 
         image_metadata = {

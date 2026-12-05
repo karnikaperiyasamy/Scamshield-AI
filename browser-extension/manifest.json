@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "ScamShield AI — Safe Link Guard",
+  "name": "SafeSphere AI — Safe Link Guard",
   "version": "1.0.0",
-  "description": "Check the current tab URL for phishing, lookalike domains, and unsafe redirects before logging in or paying.",
+  "description": "Think Smart. Stay Safe. Check websites for phishing, lookalike domains, and unsafe redirects with SafeSphere AI.",
   "permissions": ["activeTab"],
   "host_permissions": [
     "http://127.0.0.1:8010/*",
@@ -10,6 +10,6 @@
   ],
   "action": {
     "default_popup": "popup.html",
-    "default_title": "Check Site with ScamShield AI"
+    "default_title": "Check Site with SafeSphere AI"
   }
 }

@@ -1,1 +1,1 @@
-"""Independent safe feature extension services for ScamShield AI."""
+"""Independent safe feature extension services for SafeSphere AI."""

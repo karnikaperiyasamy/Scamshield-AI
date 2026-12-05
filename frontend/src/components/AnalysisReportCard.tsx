@@ -57,7 +57,7 @@ export const AnalysisReportCard: React.FC<AnalysisReportCardProps> = ({
 
   const handleCopyReport = async () => {
     const formatted = [
-      `ScamShield AI — Analysis Report`,
+      `SafeSphere AI — Analysis Report`,
       `Risk Status: ${report.risk_category}`,
       `Risk Score: ${report.risk_score}/100 | Confidence: ${Math.round(report.confidence * 100)}% | Evidence: ${report.evidence_strength}`,
       `Category: ${report.message_category} | Detected Language: ${report.detected_language}`,

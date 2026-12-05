@@ -11,7 +11,7 @@ def test_health_check_returns_ok() -> None:
     assert response.status_code == 200
     payload = response.json()
     assert payload["status"] == "ok"
-    assert payload["service"] == "scamshield-ai-module-01"
+    assert payload["service"] == "safesphere-ai-module-01"
 
 
 def test_security_headers_present() -> None:
@@ -27,7 +27,7 @@ def test_single_origin_spa_serving_and_api_404_isolation() -> None:
     root_res = client.get("/")
     assert root_res.status_code == 200
     assert "text/html" in root_res.headers["content-type"]
-    assert "ScamShield AI" in root_res.text
+    assert "SafeSphere AI" in root_res.text
 
     route_res = client.get("/message-intelligence")
     assert route_res.status_code == 200

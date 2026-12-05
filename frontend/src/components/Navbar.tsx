@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link, NavLink, useNavigate } from 'react-router-dom';
-import { Globe, LogOut, Menu, ShieldCheck, User as UserIcon, X } from 'lucide-react';
+import { Globe, LogOut, Menu, User as UserIcon, X } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { useLanguage } from '../context/LanguageContext';
 import type { UiLanguage } from '../i18n/translations';
@@ -35,13 +35,13 @@ export const Navbar: React.FC = () => {
             to="/"
             className="flex items-center gap-2.5 text-white font-bold tracking-tight shrink-0"
           >
-            <span className="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-blue-600 text-white shadow-xs">
-              <ShieldCheck className="w-5 h-5" aria-hidden="true" />
+            <span className="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-slate-900 border border-slate-700/80 shadow-xs overflow-hidden">
+              <img src="/safesphere-logo.svg" alt="" className="w-8 h-8" aria-hidden="true" />
             </span>
             <span className="flex flex-col leading-tight">
               <span className="text-base font-extrabold tracking-tight">{t.brandName}</span>
               <span className="text-[11px] font-medium text-blue-300">
-                Think Before You Trust
+                Think Smart. Stay Safe.
               </span>
             </span>
           </Link>

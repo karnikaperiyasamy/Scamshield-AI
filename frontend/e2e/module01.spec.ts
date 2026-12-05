@@ -1,6 +1,6 @@
 import { expect, test } from '@playwright/test';
 
-test.describe('ScamShield AI Module 01 End-to-End', () => {
+test.describe('SafeSphere AI End-to-End', () => {
   test('Guest flow, guest-to-register save confirmation, cloud history, feedback, profile, and logout', async ({
     page,
   }) => {
@@ -9,7 +9,7 @@ test.describe('ScamShield AI Module 01 End-to-End', () => {
     // 1. Landing page -> Message Safety as Guest
     await page.goto('/');
     await expect(
-      page.getByRole('heading', { name: /Think Before You Trust\. Stay Ahead of Scams\./i })
+      page.getByRole('heading', { name: /Think Smart\. Stay Safe\./i })
     ).toBeVisible();
     await page.getByRole('link', { name: /Start Protecting Yourself/i }).click();
 
@@ -37,7 +37,7 @@ test.describe('ScamShield AI Module 01 End-to-End', () => {
     await page.getByLabel(/Email address/i).fill(uniqueEmail);
     await page.getByLabel(/^Password/i).fill('StrongPassword!123');
     await page.getByLabel(/Confirm password/i).fill('StrongPassword!123');
-    await page.getByLabel(/I agree to the ScamShield AI Terms/i).check();
+    await page.getByLabel(/I agree to the SafeSphere AI Terms/i).check();
     await page.getByRole('button', { name: /Create Account/i }).click();
 
     // 5. Redirected back to Message Intelligence with explicit save confirmation banner
@@ -67,7 +67,7 @@ test.describe('ScamShield AI Module 01 End-to-End', () => {
     await expect(page.getByText(uniqueEmail)).toBeVisible();
     await page.getByRole('button', { name: /^Logout$/i }).first().click();
     await expect(
-      page.getByRole('heading', { name: /Think Before You Trust\. Stay Ahead of Scams\./i })
+      page.getByRole('heading', { name: /Think Smart\. Stay Safe\./i })
     ).toBeVisible();
   });
 
@@ -76,7 +76,7 @@ test.describe('ScamShield AI Module 01 End-to-End', () => {
   }) => {
     await page.setViewportSize({ width: 390, height: 844 });
     await page.goto('/history');
-    await expect(page.getByRole('heading', { name: /Sign in to ScamShield AI/i })).toBeVisible();
+    await expect(page.getByRole('heading', { name: /Sign in to SafeSphere AI/i })).toBeVisible();
   });
 
   test('Before-You-Act, URL Checker, Analyzers Hub, and Emergency Center work end-to-end', async ({

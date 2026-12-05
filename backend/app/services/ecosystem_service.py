@@ -220,7 +220,7 @@ EDUCATION_MODULES = [
 ]
 
 HEALTH_CHECKLIST_ITEMS = [
-    ("verify_email", "Verify your ScamShield AI account email", "உங்கள் ScamShield AI மின்னஞ்சலை சரிபார்க்கவும்", "अपना ScamShield AI ईमेल सत्यापित करें", 20),
+    ("verify_email", "Verify your SafeSphere AI account email", "உங்கள் SafeSphere AI மின்னஞ்சலை சரிபார்க்கவும்", "अपना SafeSphere AI ईमेल सत्यापित करें", 20),
     ("mfa_enabled", "Enable 2FA/MFA on your primary email and banking apps", "முதன்மை மின்னஞ்சல் & வங்கி செயலிகளில் 2FA இயக்கவும்", "अपने ईमेल और बैंकिंग ऐप्स पर 2FA/MFA चालू करें", 25),
     ("unique_passwords", "Use unique, strong passwords for banking and email accounts", "வங்கி மற்றும் மின்னஞ்சலுக்கு தனித்துவமான வலுவான கடவுச்சொல் பயன்படுத்தவும்", "बैंकिंग और ईमेल खातों के लिए अलग और मजबूत पासवर्ड रखें", 20),
     ("upi_pin_hygiene", "Never reuse your phone unlock PIN as your UPI PIN", "மொபைல் லாக் பின் எண்ணை UPI PIN ஆகப் பயன்படுத்தாதீர்கள்", "अपने फोन लॉक पिन को कभी UPI PIN के रूप में उपयोग न करें", 15),
@@ -301,7 +301,7 @@ class EcosystemService:
                 full_name=row.contact_name,
                 title=f"Trusted Contact Status Updated ({status})",
                 message=(
-                    f"Your trusted contact connection with {user.full_name} on ScamShield AI "
+                    f"Your trusted contact connection with {user.full_name} on SafeSphere AI "
                     f"has been updated to {status}."
                 ),
             )

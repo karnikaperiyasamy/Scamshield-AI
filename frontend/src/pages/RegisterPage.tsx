@@ -291,7 +291,7 @@ export const RegisterPage: React.FC = () => {
                 className="mt-1 w-4 h-4 accent-blue-700"
               />
               <label htmlFor="reg-accept-terms" className="text-xs text-slate-700 leading-relaxed">
-                I agree to the ScamShield AI Terms of Service and Privacy Notice (saved scan history
+                I agree to the SafeSphere AI Terms of Service and Privacy Notice (saved scan history
                 is isolated to my account and deleted upon account removal).
               </label>
             </div>

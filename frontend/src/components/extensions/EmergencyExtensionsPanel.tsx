@@ -145,7 +145,7 @@ export const EmergencyExtensionsPanel: React.FC<{ isAuthenticated: boolean }> = 
         </div>
         <p className="text-xs text-slate-600">
           Calculate reporting urgency, look up verified official bank fraud helplines, and prepare an
-          auto-filled draft for cybercrime.gov.in. ScamShield never submits complaints automatically.
+          auto-filled draft for cybercrime.gov.in. SafeSphere AI never submits complaints automatically.
         </p>
 
         <form onSubmit={handleGeneratePlan} className="grid grid-cols-1 sm:grid-cols-3 gap-3">

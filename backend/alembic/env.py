@@ -1,4 +1,4 @@
-"""Alembic environment configuration for ScamShield AI Module 01."""
+"""Alembic environment configuration for SafeSphere AI."""
 
 from logging.config import fileConfig
 

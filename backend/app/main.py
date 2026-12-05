@@ -1,4 +1,4 @@
-"""FastAPI application entrypoint for ScamShield AI Module 01."""
+"""FastAPI application entrypoint for SafeSphere AI."""
 
 from pathlib import Path
 
@@ -29,9 +29,9 @@ logger = configure_logging()
 
 
 def create_app() -> FastAPI:
-    """Application factory for ScamShield AI Module 01."""
+    """Application factory for SafeSphere AI."""
     app = FastAPI(
-        title="ScamShield AI — Module 01 API",
+        title="SafeSphere AI — Digital Safety API",
         description=(
             "AI Message & Communication Intelligence backend with Guest Mode, "
             "JWT + HttpOnly Refresh Session authentication, hybrid scam detection, "
@@ -94,7 +94,7 @@ def create_app() -> FastAPI:
     async def health_check() -> dict[str, str]:
         return {
             "status": "ok",
-            "service": "scamshield-ai-module-01",
+            "service": "safesphere-ai-module-01",
             "environment": settings.APP_ENV,
         }
 

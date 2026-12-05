@@ -44,7 +44,7 @@ from app.utils.exceptions import (
 )
 from app.utils.validators import normalize_email
 
-logger = logging.getLogger("scamshield")
+logger = logging.getLogger("safesphere")
 
 
 @dataclass
@@ -260,7 +260,7 @@ class AuthenticationService:
                 recipient=user.email,
                 full_name=user.full_name,
                 event_title="Password Reset Completed",
-                detail="Your ScamShield AI password was reset and all previous login sessions were signed out.",
+                detail="Your SafeSphere AI password was reset and all previous login sessions were signed out.",
             )
         except Exception as exc:
             logger.warning("Security alert email failed after password reset: %s", type(exc).__name__)
@@ -371,7 +371,7 @@ class AuthenticationService:
                 recipient=target_email,
                 full_name=target_name,
                 event_title="Account Deleted",
-                detail="Your ScamShield AI account and saved scan history have been permanently deleted.",
+                detail="Your SafeSphere AI account and saved scan history have been permanently deleted.",
             )
         except Exception as exc:
             logger.warning("Account deletion notification email failed: %s", type(exc).__name__)

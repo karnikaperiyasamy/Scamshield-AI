@@ -190,7 +190,7 @@ class GuardianAndSafetyFlowService:
             "matched_verified_threat_feed": matched_verified,
             "signals": signals or ["No verified scam reports found locally; always verify unexpected callers via official numbers."],
             "limitations": [
-                "ScamShield checks only local verified threat indicators and structural numbering patterns—it does not intercept calls or query private telecom subscriber databases.",
+                "SafeSphere AI checks only local verified threat indicators and structural numbering patterns—it does not intercept calls or query private telecom subscriber databases.",
             ],
         }
 

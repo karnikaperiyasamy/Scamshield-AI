@@ -1,8 +1,8 @@
-# ScamShield AI
+# SafeSphere AI
 
-**Think Before You Trust. Stay Ahead of Scams.**
+**Think Smart. Stay Safe.**
 
-ScamShield AI is a full-stack cybersecurity, scam prevention, and digital fraud response platform built for everyday users across India with **React + TypeScript + Vite + Tailwind CSS**, **Python + FastAPI + SQLAlchemy + Alembic**, and **PostgreSQL**.
+SafeSphere AI is an intelligent digital safety and fraud-prevention platform that helps individuals, families, students, senior citizens, and businesses identify digital threats, prevent scams, protect sensitive information, and respond to cyber fraud across India. Built with **React + TypeScript + Vite + Tailwind CSS**, **Python + FastAPI + SQLAlchemy + Alembic**, and **PostgreSQL**.
 
 ---
 
@@ -23,7 +23,7 @@ ScamShield AI is a full-stack cybersecurity, scam prevention, and digital fraud 
 From the project root in PowerShell:
 
 ```powershell
-.\start_scamshield.ps1
+.\start_safesphere.ps1
 ```
 
 Then open **`http://127.0.0.1:8010`** in Google Chrome. Both the React application (`frontend/dist`) and all `/api/v1/*` routes run together on `127.0.0.1:8010`.

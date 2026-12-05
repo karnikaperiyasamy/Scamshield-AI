@@ -8,7 +8,7 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
 class Settings(BaseSettings):
-    """Centralized configuration for ScamShield AI Module 01."""
+    """Centralized configuration for SafeSphere AI."""
 
     model_config = SettingsConfigDict(
         env_file=".env",
@@ -17,7 +17,7 @@ class Settings(BaseSettings):
         extra="ignore",
     )
 
-    APP_NAME: str = "ScamShield AI"
+    APP_NAME: str = "SafeSphere AI"
     APP_ENV: Literal["development", "testing", "staging", "production"] = "development"
     DEBUG: bool = False
     API_V1_PREFIX: str = "/api/v1"
@@ -31,8 +31,8 @@ class Settings(BaseSettings):
     ACCESS_TOKEN_EXPIRE_MINUTES: int = Field(default=15, ge=1, le=120)
     REFRESH_TOKEN_EXPIRE_DAYS: int = Field(default=7, ge=1, le=90)
     REFRESH_TOKEN_REMEMBER_ME_DAYS: int = Field(default=30, ge=1, le=180)
-    REFRESH_COOKIE_NAME: str = "scamshield_refresh_token"
-    CSRF_COOKIE_NAME: str = "scamshield_csrf_token"
+    REFRESH_COOKIE_NAME: str = "safesphere_refresh_token"
+    CSRF_COOKIE_NAME: str = "safesphere_csrf_token"
     COOKIE_SECURE: bool = False
     COOKIE_SAMESITE: Literal["lax", "strict", "none"] = "lax"
 
@@ -41,9 +41,9 @@ class Settings(BaseSettings):
     CORS_ORIGINS: str = "http://localhost:5173,http://127.0.0.1:5173"
 
     # PostgreSQL Database
-    DATABASE_URL: str = "postgresql+psycopg://postgres:postgres@localhost:5432/scamshield"
+    DATABASE_URL: str = "postgresql+psycopg://postgres:postgres@localhost:5432/safesphere"
     TEST_DATABASE_URL: str = (
-        "postgresql+psycopg://postgres:postgres@localhost:5432/scamshield_test"
+        "postgresql+psycopg://postgres:postgres@localhost:5432/safesphere_test"
     )
 
     # External AI Provider
@@ -59,7 +59,7 @@ class Settings(BaseSettings):
     SMTP_PORT: int = 587
     SMTP_USERNAME: str = ""
     SMTP_PASSWORD: str = ""
-    SMTP_FROM_EMAIL: str = "no-reply@scamshield.local"
+    SMTP_FROM_EMAIL: str = "no-reply@safesphere.local"
     SMTP_USE_TLS: bool = True
 
     # Rate Limiting & Retention
